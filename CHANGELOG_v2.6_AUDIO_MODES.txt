@@ -1,0 +1,8 @@
+# Changelog — v2.6 beta
+
+- Documented the selectable Android audio-source profiles.
+- Added explicit notes distinguishing playback capture from microphone capture.
+- Recorded the reported POCO C71 test observations without treating them as universal guarantees.
+- Documented WIN / LOSE / RESET hotkeys.
+- Clarified that composite preview and single-window recording still require validation on the target PC.
+- Clarified beta status and third-party licensing considerations.
