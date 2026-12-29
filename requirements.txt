@@ -1,0 +1,1 @@
+opencv-python\nnumpy\nPillow>=10.0.0\npynput\npytesseract>=0.3.10\n
